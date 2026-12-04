@@ -1,0 +1,26 @@
+[
+  {
+    "booking_id": 1,
+    "client_name": "Alibek Kairov",
+    "tour_name": "Antalya All-Inclusive",
+    "status": "confirmed",
+    "booking_date": "2026-04-01",
+    "total_paid": 650
+  },
+  {
+    "booking_id": 2,
+    "client_name": "Madina Yerbolova",
+    "tour_name": "Classic Rome",
+    "status": "pending",
+    "booking_date": "2026-04-05",
+    "total_paid": 890
+  },
+  {
+    "booking_id": 3,
+    "client_name": "Timur Sagatov",
+    "tour_name": "Phuket Island Escape",
+    "status": "confirmed",
+    "booking_date": "2026-04-10",
+    "total_paid": 1200
+  }
+]

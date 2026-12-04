@@ -1,0 +1,7 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: travel_tours_export.csv>
+index,tour_id,tour_name,country_name,destination_city,duration_days,price
+0,1,Antalya All-Inclusive,Turkey,Antalya,7,650.0
+1,5,Istanbul Discovery,Turkey,Istanbul,6,780.0
+2,2,Classic Rome,Italy,Rome,5,890.0
+3,4,Paris Romance,France,Paris,4,950.0
