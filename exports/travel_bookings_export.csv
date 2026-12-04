@@ -1,6 +1,4 @@
-<PARSED TEXT FOR SHEET: 1 / 1 TABS
-TAB NAME: travel_bookings_export.csv>
-index,tour_name,status,booking_count,total_paid
-0,Phuket Island Escape,confirmed,1,1200.0
-1,Classic Rome,pending,1,890.0
-2,Antalya All-Inclusive,confirmed,1,650.0
+﻿tour_name,status,booking_count,total_paid
+Phuket Island Escape,confirmed,1,1200.00
+Classic Rome,pending,1,890.00
+Antalya All-Inclusive,confirmed,1,650.00
